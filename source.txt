@@ -1,0 +1,44 @@
+Jibuboh Daniel
+Lagos
+08133770248 lillysteez@gmail.com
+Websites, Portfolios, Profiles https://paytec-3e8z.onrender.com
+Tyron-two.vercel.app
+Summary
+Frontend-focused web developer with real-world experience designing and improving functional systems, including a school internet gateway with integrated advertisement pages. Built and developed Paytec, a full-stack payment platform with Paystack integration, messaging, and notification handling. Also developed a custom game engine supporting both 2D and 3D elements. Focused on creating responsive, user-friendly interfaces and delivering practical solutions that improve user experience. Currently expanding into full-stack development while collaborating with teams and businesses to deliver reliable web solutions.
+Skills
+HTML
+CSS
+JavaScript
+React
+Next.js
+Node.js
+Express
+REST API Development
+PostgreSQL
+Git
+Version Control
+Responsive Web Design
+Payment Integration
+UI/UX Improvement
+Experience
+Paytec
+Full-Stack Developer Designed and developed Paytec, a full-stack web-based payment platform created to simplify and digitize student payment processes.
+Reduced the stress of queueing and manual confirmation by enabling seamless online payments and automated verification.
+Integrated Paystack for secure transactions and built backend systems for payment verification, messaging, and notification handling, ensuring users receive real-time updates.
+School Internet Gateway
+Frontend Developer
+Contributed to the redesign and development of a school internet access gateway.
+Built user-facing pages including advertisement and onboarding screens, improving layout, responsiveness, and overall usability.
+Focused on delivering a smooth experience across devices while effectively presenting information and promotional content.
+Custom Engine
+Game Engine Developer
+Developed a custom game engine to support both 2D and 3D game development.
+Built core systems including rendering, scene management, and game logic handling.
+Focused on creating a flexible framework for interactive applications, demonstrating strong system design and problem-solving skills.
+ 
+Availability
+Available for freelance work, internships, and collaboration with agencies or development teams.
+Languages
+English
+A1
+Beginner
